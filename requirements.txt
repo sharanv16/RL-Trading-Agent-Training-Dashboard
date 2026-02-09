@@ -1,0 +1,8 @@
+numpy
+pandas
+yfinance
+gymnasium
+stable-baselines3
+matplotlib
+streamlit
+altair
